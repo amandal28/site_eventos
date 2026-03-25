@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Acme&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F7F9FC;
+    margin: 20px;
+}
+
+h1 {
+    color: #4B3FC1;
+    text-align: center;
+    margin-bottom: 30px;
+    font-family: "Acme", sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: #4B3FC1;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* TABELAS */
+table {
+    border-collapse: separate;
+    border-spacing:0 ;
+    border-radius: 20px;
+    overflow: hidden;
+    width: 80%;
+    margin-bottom: 30px;
+    background:#ffffff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    
+}
+
+.tabela th {
+    text-align: center;
+}
+
+/* CABEÇALHO */
+table th {
+    background-color: #81d7f9;
+    color: rgb(255, 255, 255);
+    padding: 10px;
+    text-align: center;
+}
+
+/* CÉLULAS */
+table td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* LINHAS */
+table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+table tr:hover {
+    background-color: #ddd;
+}
+
+/* PRIMEIRA LINHA (TÍTULO) */
+.primeiralinha {
+    background-color: #041a31 !important;
+    color: white;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* BOTÕES */
+td a {
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 2px;
+    display: inline-block;
+}
+
+/* EDITAR */
+td a[href*="editar"] {
+    background-color: #03c796;
+    color: white;
+}
+
+/* DELETAR */
+td a[href*="deletar"] {
+    background-color: #8e3447;
+    color: white;
+}
+
+/* INSCREVER */
+td a[href*="inscrever"] {
+    background-color: #4B3FC1;
+    color: white;
+}
+
+/* BOTÃO CADASTRAR */
+th a {
+    
+    color: rgb(19, 40, 117);
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+.primeiralinha th {
+    text-align: center;
+}
+
+.primeiralinha a {
+    display: inline-block;
+    text-align: center;
+}
+
+
+.par{
+    padding-right: 27%;
+}
+
+.ev{
+    padding-right: 20%;
+}
+
+.insc{
+    padding-right: 30%;
+}
+
+/* CONTAINER DO FORM */
+.form-container {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    width: 400px;
+    margin: 30px auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* TÍTULO */
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2f3e46;
+}
+
+/* LABEL */
+.form-container label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #34495e;
+}
+
+/* INPUTS */
+.form-container input,
+.form-container textarea,
+.form-container select {
+    width: 100%;
+    padding: 10px 0;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.2s;
+}
+
+/* FOCO (quando clica) */
+.form-container input:focus,
+.form-container textarea:focus,
+.form-container select:focus {
+    border-color: #52796f;
+    box-shadow: 0 0 5px rgba(82, 121, 111, 0.3);
+}
+
+/* BOTÃO */
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #52796f;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* HOVER BOTÃO */
+.form-container button:hover {
+    background-color: #3a5a50;
+}
+
+/* LINK VOLTAR */
+.form-container a {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #457b9d;
+}
+
+.msg {
+    padding: 15px 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* ERRO */
+.msg-erro {
+    background-color: #fdecea;
+    color: #a94442;
+    border-left: 5px solid #e74c3c;
+}
+
